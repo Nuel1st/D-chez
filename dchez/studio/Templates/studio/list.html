@@ -1,0 +1,28 @@
+{% extends 'studio/base.html' %}
+{% block content %}
+
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h3>Clients</h3>
+    <a href="/clients/add/" class="btn btn-primary">+ Add Client</a>
+</div>
+
+<div class="row">
+    {% for client in clients %}
+    <div class="col-md-4">
+        <div class="card p-3 mb-3">
+            <h5>{{ client.name }}</h5>
+            <p class="text-muted">{{ client.phone }}</p>
+
+            <a href="/clients/{{ client.id }}/" class="btn btn-sm btn-dark">
+                View Details
+            </a>
+        </div>
+    </div>
+    {% empty %}
+    <p>No clients yet.</p>
+    {% endfor %}
+</div>
+
+
+
+{% endblock %}

@@ -1,0 +1,76 @@
+:root {
+    --black: #0B0B0B;
+    --peach: #F7AFAF;
+    --light-peach: #FFF1F1;
+    --white: #FFFFFF;
+    --gray: #777;
+}
+
+/* Reset */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: var(--light-peach);
+}
+
+/* Navbar */
+.navbar {
+    background: var(--black);
+    color: var(--white);
+    padding: 18px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar h2 {
+    margin: 0;
+}
+
+.nav-links a {
+    color: var(--white);
+    margin-left: 20px;
+    text-decoration: none;
+}
+
+/* Container */
+.container {
+    padding: 30px;
+}
+
+/* Cards */
+.card {
+    background: var(--white);
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    transition: 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+}
+
+/* Buttons */
+.btn {
+    background: var(--peach);
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 6px;
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+/* Form */
+.form-group {
+    margin-bottom: 15px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+}

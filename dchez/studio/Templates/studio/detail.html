@@ -1,0 +1,54 @@
+{% extends 'studio/base.html' %}
+{% block content %}
+
+<div class="card p-4">
+    <h3>{{ client.name }}</h3>
+    <p><strong>Phone:</strong> {{ client.phone }}</p>
+    <p><strong>Address:</strong> {{ client.address }}</p>
+</div>
+
+<br>
+
+<div class="d-flex justify-content-between">
+    <h4>Measurements</h4>
+    <a href="#" class="btn btn-primary btn-sm">Add Measurements</a>
+</div>
+
+<div class="card p-3 mt-2">
+    <p class="text-muted">No measurements yet</p>
+</div>
+
+<br>
+
+<div class="d-flex justify-content-between">
+    <h4>Orders</h4>
+    <a href="#" class="btn btn-primary btn-sm">Create Order</a>
+</div>
+
+<div class="card p-3 mt-2">
+    <p class="text-muted">No orders yet</p>
+</div>
+
+
+<!-- <div class="d-flex justify-content-between">
+    <h4>Measurements</h4>
+    <a href="{% url 'add_measurement' client.id %}" class="btn btn-primary btn-sm">
+        Add / Update
+    </a>
+</div>
+
+<div class="card p-3 mt-2">
+    {% if client.measurement %}
+        <p>Chest: {{ client.measurement.chest }}</p>
+        <p>Waist: {{ client.measurement.waist }}</p>
+        <p>Hip: {{ client.measurement.hip }}</p>
+        <p>Shoulder: {{ client.measurement.shoulder }}</p>
+        <p>Length: {{ client.measurement.length }}</p>
+    {% else %}
+        <p class="text-muted">No measurements yet</p>
+    {% endif %}
+</div> -->
+
+{% endblock %}
+
+

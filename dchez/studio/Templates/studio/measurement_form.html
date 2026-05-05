@@ -1,0 +1,41 @@
+{% extends 'studio/base.html' %}
+{% block content %}
+
+<h3>Measurements for {{ client.name }}</h3>
+
+<div class="card p-4">
+    <form method="post">
+        {% csrf_token %}
+
+        <div class="row">
+            <div class="col-md-6 mb-3">
+                <label>Chest</label>
+                {{ form.chest }}
+            </div>
+
+            <div class="col-md-6 mb-3">
+                <label>Waist</label>
+                {{ form.waist }}
+            </div>
+
+            <div class="col-md-6 mb-3">
+                <label>Hip</label>
+                {{ form.hip }}
+            </div>
+
+            <div class="col-md-6 mb-3">
+                <label>Shoulder</label>
+                {{ form.shoulder }}
+            </div>
+
+            <div class="col-md-6 mb-3">
+                <label>Length</label>
+                {{ form.length }}
+            </div>
+        </div>
+
+        <button class="btn btn-primary">Save Measurements</button>
+    </form>
+</div>
+
+{% endblock %}
